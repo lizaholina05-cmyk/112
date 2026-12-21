@@ -1,0 +1,11 @@
+[versions]
+agp = "8.13.2"
+kotlin = "2.2.21"
+ageSignals = "0.0.1-beta02"
+
+[libraries]
+age-signals = { module = "com.google.android.play:age-signals", version.ref = "ageSignals" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
