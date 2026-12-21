@@ -11,7 +11,7 @@ import android.widget.TextView
 import com.google.android.play.agesignals.AgeSignalsAccessRequest
 import com.google.android.play.agesignals.AgeSignalsManagerFactory
 import com.google.android.play.agesignals.AgeSignalsRequest
-import com.google.android.play.agesignals.AgeSignalsStatus
+import com.google.android.play.agesignals.model.AgeSignalsStatus
 
 class MainActivity : Activity() {
     private lateinit var output: TextView
