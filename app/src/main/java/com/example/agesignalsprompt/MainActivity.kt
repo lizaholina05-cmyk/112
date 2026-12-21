@@ -94,7 +94,12 @@ class MainActivity : Activity() {
                     }
                 }
                 .addOnFailureListener { error ->
-                    output.text = "Ошибка Age Signals: ${error.message}"
+                    val message = error.message.orEmpty()
+                    output.text = if (message.contains("-9") || message.contains("APP_NOT_OWNED")) {
+                        "APP_NOT_OWNED (-9): приложение установлено не из Google Play. Чтобы проверить настоящий запрос Age Signals, приложение должно быть установлено через Google Play."
+                    } else {
+                        "Ошибка Age Signals: $message"
+                    }
                     requestButton.isEnabled = true
                 }
         } catch (error: Exception) {
